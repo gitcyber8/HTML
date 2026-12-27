@@ -3,38 +3,149 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Personal Information Table</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Profile</title>
+
+    <style>
+        /* General Styling */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #e0f2fe, #eef2ff);
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 30px 16px;
+            color: #1e293b;
+        }
+
+        /* Profile Card */
+        .profile-card {
+            width: 100%;
+            max-width: 650px;
+            background-color: white;
+            border-radius: 18px;
+            overflow: hidden;
+
+            box-shadow: 0 14px 35px rgba(30, 41, 59, 0.12);
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(120deg, #0f766e, #2563eb);
+            color: white;
+            text-align: center;
+            padding: 32px 20px;
+        }
+
+        header h1 {
+            margin: 0 0 8px;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 0;
+            color: #dbeafe;
+        }
+
+        /* Table */
+        .table-wrapper {
+            padding: 24px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 16px;
+            text-align: left;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        th {
+            width: 36%;
+            color: #0f766e;
+            background-color: #f0fdfa;
+        }
+
+        tr:last-child th,
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tr:hover td {
+            background-color: #f8fafc;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 0 20px 22px;
+            color: #64748b;
+            font-size: 13px;
+        }
+
+    
+    </style>
 </head>
+
 <body>
 
-    <h2>Personal Information</h2>
+    <main class="profile-card">
 
-    <table border="1" cellpadding="10">
-        <tr>
-            <th>Name</th>
-            <td>Debanshu Tripathy</td>
-        </tr>
+        <header>
+            <h1>Personal Profile</h1>
+            <p>A little information about me</p>
+        </header>
 
-        <tr>
-            <th>Roll Number</th>
-            <td>25051084</td>
-        </tr>
+        <div class="table-wrapper">
 
-        <tr>
-            <th>Branch</th>
-            <td>Computer Science and Engineering</td>
-        </tr>
+            <table>
 
-        <tr>
-            <th>College</th>
-            <td>KIIT</td>
-        </tr>
+                <tr>
+                    <th>Name</th>
+                    <td>Debanshu Tripathy</td>
+                </tr>
 
-        <tr>
-            <th>Hobby</th>
-            <td>Playing Badminton</td>
-        </tr>
-    </table>
+                <tr>
+                    <th>Roll Number</th>
+                    <td>25051084</td>
+                </tr>
+
+                <tr>
+                    <th>Branch</th>
+                    <td>Computer Science and Engineering</td>
+                </tr>
+
+                <tr>
+                    <th>College</th>
+                    <td>KIIT</td>
+                </tr>
+
+                <tr>
+                    <th>Hobby</th>
+                    <td>Playing Badminton and Listening to Music</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+        <footer>
+            Thanks for visiting my profile!
+        </footer>
+
+    </main>
 
 </body>
 </html>
